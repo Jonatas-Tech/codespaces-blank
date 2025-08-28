@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="scr/styles/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <title>Expresso Italia</title>
+    <link rel="shortcut icon" href="scr/img/logo2.jpg" type="image/x-icon">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+           <img src="scr/img/logo.png" alt="" id="logo">
+            <ul id="nav_list">
+                <li class="nav_iten active">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav_iten">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav_iten">
+                    <a href="#local">Endereço</a>
+                </li>
+                
+            </ul>
+            <button class="btn-default"><a href="#">Fazer Pedido</a></button>
+
+            <button id="mobile_btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav_iten ">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav_iten">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav_iten">
+                    <a href="#local">Endereço</a>
+                </li>
+                
+            </ul>
+            <button class="btn-default"><a href="#">Fazer Pedido</a></button>
+
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            
+            <div id="cta">
+                <h1 class="title">
+                Sinta o Verdadeiro Sabor da
+        <span>Italia</span>
+                </h1>
+
+                <p class="description">
+                     A melhor pizzaria da região! Pizzas artesanais, ingredientes frescos e delivery rápido. Peça já e aproveite cada fatia!
+                </p>
+
+                <div id="cta_button">
+                    <a href="#" class="btn-default">
+                        Ver cardápio
+                    </a>
+
+                    <a href="tel:+55(81)909090900" id="phone_button">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone"></i>
+                        </button>
+                        (81)909090900
+                    </a>
+                </div>
+
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/jon_massis.tech?igsh=ZHh3ZzdweHExY2Jt">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="scr/img/mussarela.png" alt="">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Cardápio</h2>
+            <h3 class="section-subtitle">Nossas Pizzas</h3>
+
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="scr/img/Nordestina.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Pizza Nordestina
+                    </h3>
+
+                    <span class="dish-description">
+                        Uma explosão de sabores típicos do Nordeste! Preparada com carne de sol suculenta, queijo coalho derretido, tomate e um toque especial de coentro, finalizada com manteiga de garrafa para um sabor autêntico e irresistível.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$50,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="scr/img/Pizza.png" class="dish-imagen" alt="">
+
+                    <h3 class="dish-title">
+                      Pizza de Mussarela
+                    </h3>
+
+                    <span class="dish-description">
+                       Clássica e irresistível! Preparada com massa fina e crocante, molho de tomate especial e uma generosa camada de mussarela derretida, finalizada com orégano e um toque de manjericão  para realçar o sabor. Simples e perfeita para todos os paladares!.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$30,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="scr/img/Calabresa.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                       Pizza de Calabresa
+                    </h3>
+
+                    <span class="dish-description">
+                        Tradicional e saborosa! Preparada com massa crocante, molho de tomate especial, generosas fatias de calabresa levemente douradas, cebola fatiada e um toque de orégano, garantindo um sabor marcante e irresistível.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$40,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="scr/img/Doce.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Pizza de Morango com Nutella
+                    </h3>
+
+                    <span class="dish-description">
+                        Uma sobremesa irresistível! Massa leve e assada no ponto certo, coberta com uma generosa camada de Nutella cremosa e finalizada com morangos frescos, garantindo a combinação perfeita entre doce e frutado.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$55,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="local">
+            <img src="scr/img/Local.png" id="local-mapa" alt="">
+
+            <div id="local_content">
+                <h2 class="section-title">
+                    Nosso Endereço
+                </h2>
+                <h3 class="section-subtitle">
+                   Veja a melhor forma de chegar até nossa unidade <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="#C48939" viewBox="0 0 384 512">
+  <path d="M168 0C75.1 0 0 75.1 0 168c0 87.6 146.6 293.4 156.6 307.4c6 8.3 17.8 8.3 23.8 0C237.4 461.4 384 255.6 384 168C384 75.1 308.9 0 216 0H168zM192 240c-39.8 0-72-32.2-72-72s32.2-72 72-72s72 32.2 72 72s-32.2 72-72 72z"/>
+</svg></h3>  
+           <div class="mapa-content">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6150136.8764008675!2d7.429268919299029!3d41.17824306888591!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d4fe82448dd203%3A0xe22cf55c24635e6f!2zSXTDoWxpYQ!5e0!3m2!1spt-BR!2sbr!4v1754519845091!5m2!1spt-BR!2sbr"
+                 width="100%" 
+                 height="400px" 
+                 style="border:0;" 
+                 allowfullscreen="" 
+                 loading="lazy"
+                 class="mapa">
+                </iframe>
+
+             </div>
+           </div>
+           <div class="mapa-content-mobile">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6150136.8764008675!2d7.429268919299029!3d41.17824306888591!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12d4fe82448dd203%3A0xe22cf55c24635e6f!2zSXTDoWxpYQ!5e0!3m2!1spt-BR!2sbr!4v1754519845091!5m2!1spt-BR!2sbr"
+                 width="100%" 
+                 height="400px" 
+                 style="border:0;" 
+                 allowfullscreen="" 
+                 loading="lazy"
+                 class="mapa-mobile">
+                </iframe>
+
+             </div>
+        
+    </main>
+
+    <footer>
+       <img src="scr/img/wave.svg" alt="">
+
+       <div id="footer_itens">
+        <span id="copyright">
+            &copy 2025 Jon_Massis.Tech
+        </span>
+
+         <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/jon_massis.tech?igsh=ZHh3ZzdweHExY2Jt">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+       </div>
+    </footer>
+    <script src="scr/javascript/script.js"></script>
+</body>
+</html>

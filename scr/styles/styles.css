@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('menu.css');
+@import url('home.css');
+@import url('local.css');
+
+*{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style:normal;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+  header{
+    width: 100%;
+    padding: 8px 8%;
+    background-color: #391111;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+  }
+  #navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #logo{
+    height: 100px;
+    color:white;
+    max-height: 120px;
+    width: auto;
+    
+  }
+  #nav_list{
+    display: flex;
+    list-style: none;
+    gap: 48px;
+  }
+  .nav_iten a {
+    text-decoration: none;
+    color: #F5F1D8;
+    font-weight: 600;
+  }
+  .nav_iten.active a{
+    color: #F5F1D8;
+    border-bottom: 3px solid #C48939;
+  }
+
+  body{
+    background-color:  #F5F1D8;
+  }
+  section{
+    padding: 28px 8% ;
+  }
+
+  .btn-default{
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #C48939;
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px 2px rgba(0,0, 0,0.1);
+    cursor: pointer;
+    transition: background-color .3s ease;
+  }
+  .btn-default a {
+    text-decoration: none;
+    color: #391111;
+  }
+  .btn-default:hover{
+    background-color: #F5F1D8;
+
+  }
+  .social-media-buttons{
+    display: flex;
+    gap: 18px;
+
+  }
+  .social-media-buttons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 40px;
+    font-size: 1.25rem;
+    border-radius: 10px;
+    background-color: #F5F1D8;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0px 0px 12px 4px rgba(0,0, 0,0.1);
+    transition: box-shadow.3s ease;
+  }
+  .social-media-buttons a:hover{
+    box-shadow: 0px 0px 12px 8px rgba(0,0, 0,0.1);
+  }
+  .section-title{
+    color: #C48939;
+    font-size: 1.563rem;
+  }
+
+  .section-subtitle{
+    font-size: 2.1875rem;
+  }
+  
+  #mobile_btn{
+    display: none;
+    
+  }
+  #mobile_menu{
+    display: none;
+  }
+
+  footer{
+    background-color:wheat ;
+  }
+  #footer_itens{
+    display: flex;
+    justify-content: space-between;
+    padding: 0% 8% 24px 8%;
+    align-items: center;
+  }
+  #copyright{
+    color: black;
+    font-weight: 500;
+    
+  }
+  @media screen and (max-width: 1170px){
+    #nav_list,
+    #navbar .btn-default{
+      display: none;
+    }
+    #mobile_btn{
+    display: block;
+    border: none;
+    background-color: transparent;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #F5F1D8;
+  }
+   #mobile_menu.active{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+   }
+   #mobile_nav_list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0px;
+   }
+   #mobile_nav_list .nav_iten{
+    list-style: none;
+    text-align: center;
+   }
+  }
+   @media screen and (max-width: 600px){
+    #footer_itens{
+      flex-direction: column;
+      gap: 20px;
+    }
+   }
